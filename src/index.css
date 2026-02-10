@@ -1,0 +1,7 @@
+footer {
+  background: linear-gradient(135deg, #2e8b57, #1c5c3c);
+}
+
+footer a:hover {
+  color: yellow !important;
+}
